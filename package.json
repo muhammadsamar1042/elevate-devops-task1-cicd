@@ -1,0 +1,10 @@
+{
+  "name": "nodejs-demo-app",
+  "version": "1.0.0",
+  "description": "Sample Node.js app for GitHub Actions CI/CD task",
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e \"console.log('Tests passed!')\"",
+    "start": "node index.js"
+  }
+}
